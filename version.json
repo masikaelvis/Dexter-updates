@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "notes": "Wake word now only responds to a clear \"Dexter\", not background sounds. Music now plays on YouTube in the Brave browser. After updating: tap Stop listening, then Start listening once.",
+  "versionCode": 14,
+  "versionName": "2.3",
+  "notes": "Music in Brave now unmutes automatically.",
   "apk": "Dexter.apk"
 }
