@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "notes": "Music in Brave now unmutes automatically.",
+  "versionCode": 15,
+  "versionName": "2.4",
+  "notes": "TV: if Find my TV fails you can now type the TV's IP address, and add its wired MAC address so Dexter can switch it on.",
   "apk": "Dexter.apk"
 }
