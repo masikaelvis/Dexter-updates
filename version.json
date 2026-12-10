@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "notes": "Dexter can now control your Google TV: turn it on/off, open apps, play YouTube videos and songs, volume and remote buttons. Set it up in Settings > TV.",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "notes": "Works with your Vision Plus TV: say 'Play Bien on the TV' and Dexter starts it on YouTube there, the same way casting does. Set up: Settings > TV > Find my TV.",
   "apk": "Dexter.apk"
 }
