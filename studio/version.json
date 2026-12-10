@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "notes": "First version of Studio.",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "notes": "New: Do it for me. Photos → video (Claude looks at your photos and writes the story, with slow zoom, voiceover and music) and Enhance my video (auto-trim to the best part, subtitles, colour boost, music).",
   "apk": "Studio.apk"
 }
