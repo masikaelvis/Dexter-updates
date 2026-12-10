@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "notes": "Brave: Dexter now finds and taps YouTube's mute icon so music plays with sound.",
+  "versionCode": 19,
+  "versionName": "2.8",
+  "notes": "Dexter is now linked to Elvis Projects: ask about your sites, tasks, service calls, materials and team. Needs your personal Gmail set up in Settings > Email.",
   "apk": "Dexter.apk"
 }
