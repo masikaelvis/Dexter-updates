@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "notes": "Wake word hears you at normal voice and over music (echo cancelling + auto-gain). Music pauses while Dexter listens and resumes after. After updating: Stop listening, then Start listening.",
+  "versionCode": 18,
+  "versionName": "2.7",
+  "notes": "Brave: Dexter now finds and taps YouTube's mute icon so music plays with sound.",
   "apk": "Dexter.apk"
 }
