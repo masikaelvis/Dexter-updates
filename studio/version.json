@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "notes": "New: Do it for me. Photos → video (Claude looks at your photos and writes the story, with slow zoom, voiceover and music) and Enhance my video (auto-trim to the best part, subtitles, colour boost, music).",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "notes": "Updates now install by themselves in the background.",
   "apk": "Studio.apk"
 }

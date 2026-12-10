@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "notes": "Dexter can now be your Elvis Projects sync hub: it keeps Elvis Projects running in the background on this phone so your team syncs without you opening it. Set up on Dexter's home screen.",
+  "versionCode": 22,
+  "versionName": "3.1",
+  "notes": "Updates now install by themselves in the background \u2014 no more tapping Update.",
   "apk": "Dexter.apk"
 }
