@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "notes": "TV: if Find my TV fails you can now type the TV's IP address, and add its wired MAC address so Dexter can switch it on.",
+  "versionCode": 16,
+  "versionName": "2.5",
+  "notes": "Find my TV now also searches the way the YouTube cast button does, and shows what it sees if it still can't connect.",
   "apk": "Dexter.apk"
 }
