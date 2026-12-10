@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Calls now go straight out on SIM 1 without the SIM picker. Make sure the phone permission is allowed (first Setup item on Dexter's home screen).",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "Dexter can now read and reply to your texts, WhatsApp messages and emails. It always reads a reply back and waits for your yes before sending. Finish setup on the home screen and add your email in Settings.",
   "apk": "Dexter.apk"
 }
