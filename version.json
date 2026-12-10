@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "notes": "Dexter is now linked to Elvis Projects: ask about your sites, tasks, service calls, materials and team. Needs your personal Gmail set up in Settings > Email.",
+  "versionCode": 20,
+  "versionName": "2.9",
+  "notes": "Dexter keeps Elvis Projects up to date by itself: if the last status is older than 20 minutes, it opens Elvis Projects for a moment to refresh it, then answers.",
   "apk": "Dexter.apk"
 }
