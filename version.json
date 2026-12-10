@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "Calls now go out on SIM 1 automatically (change it in Settings > Make calls from). After updating, tap the first Setup item to allow the new phone permission.",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Calls now go straight out on SIM 1 without the SIM picker. Make sure the phone permission is allowed (first Setup item on Dexter's home screen).",
   "apk": "Dexter.apk"
 }
