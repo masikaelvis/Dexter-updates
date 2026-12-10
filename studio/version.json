@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.4",
-  "notes": "New: Clone my voice \u2014 record 1 minute in Settings \u2192 Voiceover and every voiceover uses your own voice (ElevenLabs Starter plan).",
+  "versionCode": 13,
+  "versionName": "2.5",
+  "notes": "New: free voice clone on your phone \u2014 Settings \u2192 Voiceover \u2192 Clone my voice. Record 20 seconds once and every voiceover speaks in your voice (English).",
   "apk": "Studio.apk"
 }
