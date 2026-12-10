@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.2",
-  "notes": "Free online music library (search, preview, use), automatic music that fits each video with artist credit, and trending sounds added inside TikTok and Instagram when posting.",
+  "versionCode": 11,
+  "versionName": "2.3",
+  "notes": "Voiceovers: record your own voice with a teleprompter (default), or a natural human AI voice (ElevenLabs, can clone your voice), or a male phone voice. Scripts now written to sound more natural.",
   "apk": "Studio.apk"
 }
