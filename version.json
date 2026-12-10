@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "Dexter can now use your apps for you (open, read the screen, tap, type, scroll), read all your notifications, and read and add calendar events. Banking, M-Pesa and money apps are always blocked. After updating, tap the Setup items again to allow calendar and screen control.",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "Hands-free \"Dexter\" wake word now works without Picovoice. Tap Start listening on the home screen; the first time it downloads a 40 MB voice model (use Wi-Fi).",
   "apk": "Dexter.apk"
 }
