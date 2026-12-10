@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "Sharper videos (much higher quality encoding), cinematic colour grade with vignette (choose Cinematic / Natural / Punchy in Settings), elegant captions, gentler auto-correction, photos graded to match.",
+  "versionCode": 8,
+  "versionName": "2.0",
+  "notes": "All-new look: colourful tools, templates, recent videos, posting streak and bottom bar. Photos and videos now come straight from your Gallery.",
   "apk": "Studio.apk"
 }
