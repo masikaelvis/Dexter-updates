@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "notes": "Music now plays straight away: Dexter finds the exact song and starts it in YouTube Music.",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "Calls now go out on SIM 1 automatically (change it in Settings > Make calls from). After updating, tap the first Setup item to allow the new phone permission.",
   "apk": "Dexter.apk"
 }
