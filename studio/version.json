@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.1",
-  "notes": "One edit \u2192 a version for each platform (TikTok, YouTube Shorts, Instagram Reels, Facebook 4:5) with its own size, length, text positions, end card with that page's name, and its own caption. Post all now or schedule all, automatically \u2014 no share menu. Add each page name in Settings.",
+  "versionCode": 10,
+  "versionName": "2.2",
+  "notes": "Free online music library (search, preview, use), automatic music that fits each video with artist credit, and trending sounds added inside TikTok and Instagram when posting.",
   "apk": "Studio.apk"
 }
