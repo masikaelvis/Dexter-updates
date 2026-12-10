@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "notes": "Dexter keeps Elvis Projects up to date by itself: if the last status is older than 20 minutes, it opens Elvis Projects for a moment to refresh it, then answers.",
+  "versionCode": 21,
+  "versionName": "3.0",
+  "notes": "Dexter can now be your Elvis Projects sync hub: it keeps Elvis Projects running in the background on this phone so your team syncs without you opening it. Set up on Dexter's home screen.",
   "apk": "Dexter.apk"
 }
