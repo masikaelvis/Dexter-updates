@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "Messages now send automatically: SMS directly, and WhatsApp by Dexter pressing Send for you. Turn on the new 'Let Dexter press Send in WhatsApp' item in Setup.",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "Dexter can now use your apps for you (open, read the screen, tap, type, scroll), read all your notifications, and read and add calendar events. Banking, M-Pesa and money apps are always blocked. After updating, tap the Setup items again to allow calendar and screen control.",
   "apk": "Dexter.apk"
 }
