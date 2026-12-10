@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.6",
-  "notes": "AI editor now works on every video automatically: picks the best shots and moments, strongest shot first, frames each shot, corrects colour, sharpens photos, places text clear of the subject. Keep or delete versions, and a new My videos & photos screen with select-and-delete.",
+  "versionCode": 15,
+  "versionName": "2.7",
+  "notes": "Fix: scripts no longer rewrite themselves \u2014 saved as soon as they're written. New crash reporter with a Copy button. If the cloned voice or AI editor ever crashes Studio, it switches to the safe option so videos still get made.",
   "apk": "Studio.apk"
 }
