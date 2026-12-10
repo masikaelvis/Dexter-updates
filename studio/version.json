@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.5",
-  "notes": "New: free voice clone on your phone \u2014 Settings \u2192 Voiceover \u2192 Clone my voice. Record 20 seconds once and every voiceover speaks in your voice (English).",
+  "versionCode": 14,
+  "versionName": "2.6",
+  "notes": "AI editor now works on every video automatically: picks the best shots and moments, strongest shot first, frames each shot, corrects colour, sharpens photos, places text clear of the subject. Keep or delete versions, and a new My videos & photos screen with select-and-delete.",
   "apk": "Studio.apk"
 }
