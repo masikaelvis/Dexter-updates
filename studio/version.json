@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "notes": "My videos screen, enhance works on silent videos, voiceover and music now always come through.",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "Pro look: per-clip colour correction, smooth fades between scenes, TikTok-style outlined captions, animated headline, end card with your handle. New: Enhance my photos.",
   "apk": "Studio.apk"
 }
