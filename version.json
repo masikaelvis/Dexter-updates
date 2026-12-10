@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "Dexter can now read and reply to your texts, WhatsApp messages and emails. It always reads a reply back and waits for your yes before sending. Finish setup on the home screen and add your email in Settings.",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "Messages now send automatically: SMS directly, and WhatsApp by Dexter pressing Send for you. Turn on the new 'Let Dexter press Send in WhatsApp' item in Setup.",
   "apk": "Dexter.apk"
 }
