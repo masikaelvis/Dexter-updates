@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.3",
-  "notes": "Voiceovers: record your own voice with a teleprompter (default), or a natural human AI voice (ElevenLabs, can clone your voice), or a male phone voice. Scripts now written to sound more natural.",
+  "versionCode": 12,
+  "versionName": "2.4",
+  "notes": "New: Clone my voice \u2014 record 1 minute in Settings \u2192 Voiceover and every voiceover uses your own voice (ElevenLabs Starter plan).",
   "apk": "Studio.apk"
 }
