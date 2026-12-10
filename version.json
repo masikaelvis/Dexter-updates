@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "Hands-free \"Dexter\" wake word now works without Picovoice. Tap Start listening on the home screen; the first time it downloads a 40 MB voice model (use Wi-Fi).",
+  "versionCode": 11,
+  "versionName": "2.0",
+  "notes": "Dexter can now control your Google TV: turn it on/off, open apps, play YouTube videos and songs, volume and remote buttons. Set it up in Settings > TV.",
   "apk": "Dexter.apk"
 }
