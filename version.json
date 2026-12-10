@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "notes": "Find my TV now also searches the way the YouTube cast button does, and shows what it sees if it still can't connect.",
+  "versionCode": 17,
+  "versionName": "2.6",
+  "notes": "Wake word hears you at normal voice and over music (echo cancelling + auto-gain). Music pauses while Dexter listens and resumes after. After updating: Stop listening, then Start listening.",
   "apk": "Dexter.apk"
 }
