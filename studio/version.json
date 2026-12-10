@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "notes": "Updates now install by themselves in the background.",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "notes": "My videos screen, enhance works on silent videos, voiceover and music now always come through.",
   "apk": "Studio.apk"
 }
